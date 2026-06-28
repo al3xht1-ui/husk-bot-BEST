@@ -1,0 +1,30 @@
+{
+  "name": "@workspace/husk-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --enable-source-maps --watch dist/index.js",
+    "build": "node build.mjs",
+    "start": "node --enable-source-maps dist/index.js",
+    "deploy": "node dist/deploy-commands.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "discord.js": "^14.17.3",
+    "@discordjs/rest": "^2.4.3",
+    "discord-api-types": "^0.37.119",
+    "mongoose": "^8.9.5",
+    "axios": "^1.7.9",
+    "canvas": "^2.11.2",
+    "node-cron": "^3.0.3",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/uuid": "^10.0.0",
+    "@types/node-cron": "^3.0.11",
+    "esbuild": "0.27.3",
+    "typescript": "~5.9.3"
+  }
+}
